@@ -1,0 +1,11 @@
+# Check if a number is even or odd
+#Ask user to input a number
+
+number = int(input("Enter a number: "))
+#Check if the number dvides even by 2
+if number % 2 == 0:
+    #If it does print Even Number
+    print("Even number")
+else:
+    # If it doesnt print Odd Number
+    print("Odd number")
